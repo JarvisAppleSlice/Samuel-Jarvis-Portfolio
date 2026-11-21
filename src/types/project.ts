@@ -12,4 +12,7 @@ export interface Project {
 	type: string;
 	url?: string;
 	linkLabel?: string;
+	/** Optional second link, e.g. source code alongside a live listing */
+	secondaryUrl?: string;
+	secondaryLinkLabel?: string;
 }

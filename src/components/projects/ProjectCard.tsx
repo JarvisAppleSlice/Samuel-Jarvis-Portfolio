@@ -56,15 +56,19 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
 				</div>
 			</div>
 
-			{project.url && (
-				<a
-					href={project.url}
-					target="_blank"
-					rel="noreferrer"
-					className="block border-t border-black/10 px-6 py-3 font-mono text-[11.5px] text-blue hover:underline"
-				>
-					{project.linkLabel ?? "View Project"} →
-				</a>
+			{(project.url || project.secondaryUrl) && (
+				<div className="flex flex-wrap gap-x-6 gap-y-1 border-t border-black/10 px-6 py-3 font-mono text-[11.5px]">
+					{project.url && (
+						<a href={project.url} target="_blank" rel="noreferrer" className="text-blue hover:underline">
+							{project.linkLabel ?? "View Project"} →
+						</a>
+					)}
+					{project.secondaryUrl && (
+						<a href={project.secondaryUrl} target="_blank" rel="noreferrer" className="text-blue hover:underline">
+							{project.secondaryLinkLabel ?? "View on GitHub"} →
+						</a>
+					)}
+				</div>
 			)}
 		</article>
 	);

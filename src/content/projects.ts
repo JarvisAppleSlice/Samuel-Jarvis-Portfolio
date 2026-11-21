@@ -6,6 +6,20 @@ import type { Project } from "../types/project";
 // TOLERANCE/QTY SHIPPED business metrics, which don't map to anything real here.
 export const allProjects: Project[] = [
 	{
+		title: "Errorwise: Errors in Plain English",
+		description:
+			"Published VS Code extension that explains Python, JS/TS, and C# errors to beginners in plain English, with 47 offline guides and AI explanations via Copilot and the Claude API.",
+		tags: ["TypeScript", "Node.js", "VS Code API", "Claude API", "GitHub Actions"],
+		status: "live",
+		featured: true,
+		material: "TypeScript, Node.js, VS Code API",
+		type: "Personal Project",
+		url: "https://marketplace.visualstudio.com/items?itemName=jarvisappleslice.errorwise",
+		linkLabel: "View on Marketplace",
+		secondaryUrl: "https://github.com/JarvisAppleSlice/errorwise",
+		secondaryLinkLabel: "View on GitHub",
+	},
+	{
 		title: "React Recipe Database App",
 		description:
 			"React app with registration/login, recipe creation and storage, and an integrated database.",
